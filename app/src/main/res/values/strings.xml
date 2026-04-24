@@ -1,0 +1,34 @@
+<resources>
+    <string name="app_name">TaxMate</string>
+    <string name="app_tagline">Bills &amp; Compliance Assistant</string>
+    <string name="get_started">Get Started</string>
+
+    <!-- Home -->
+    <string name="home_greeting">Hello, Akshita</string>
+    <string name="home_subtitle">Your tax-ready dashboard</string>
+    <string name="tax_ready">You\'re tax-ready 👍</string>
+    <string name="tax_pending">You have pending compliance tasks</string>
+    <string name="upcoming_deadline">Upcoming Deadline</string>
+    <string name="bills_this_month">Bills This Month</string>
+    <string name="add_bill">Add Bill</string>
+    <string name="view_bills">View Bills</string>
+    <string name="deadlines">Deadlines</string>
+
+    <!-- Add Bill -->
+    <string name="add_bill_title">Add a new bill</string>
+    <string name="hint_amount">Amount (₹)</string>
+    <string name="hint_category">Category</string>
+    <string name="hint_date">Date</string>
+    <string name="hint_notes">Notes (optional)</string>
+    <string name="save_bill">Save Bill</string>
+
+    <!-- Bills List -->
+    <string name="bills_list_title">My Bills</string>
+    <string name="no_bills">No bills added yet.\nTap Add Bill to get started.</string>
+
+    <!-- Deadlines -->
+    <string name="deadlines_title">Compliance Deadlines</string>
+    <string name="filed">Filed</string>
+    <string name="pending">Pending</string>
+    <string name="mark_filed">Mark as Filed</string>
+</resources>
